@@ -120,3 +120,11 @@
   new IntersectionObserver(function (v) { wa.classList.toggle("nascosto", v[0].isIntersecting); },
     { rootMargin: "0px 0px -35% 0px" }).observe(hero);
 })();
+
+// Menù delle feste: dopo la data indicata la sezione si nasconde da sola (anche se nessuno ricostruisce il sito)
+(function () {
+  var s = document.querySelector("[data-fino]");
+  if (!s) return;
+  var d = new Date(), p = function (n) { return String(n).padStart(2, "0"); };
+  if (d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate()) >= s.getAttribute("data-fino")) s.classList.add("finito");
+})();
