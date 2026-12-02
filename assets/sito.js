@@ -80,18 +80,46 @@
         if (!ok && !primo) primo = campi[0];
       });
       if (primo) { primo.focus(); return; }
-      // messaggio WhatsApp: frase d'apertura + «etichetta: valore» per ogni campo compilato
-      const url = linkWhatsApp(form);
       const box = form.closest(".modulo");
-      const riapri = $(".riapri", box);
-      if (url) {
-        if (riapri) riapri.href = url;
-        const w = window.open(url, "_blank", "noopener");
-        if (!w) location.href = url;  // finestra bloccata: si apre nella stessa scheda
-      }
-      box.classList.add("inviato");
       const esito = $(".esito", box);
-      if (esito) { esito.setAttribute("tabindex", "-1"); esito.focus(); }
+      const mostra = () => { box.classList.add("inviato"); if (esito) { esito.setAttribute("tabindex", "-1"); esito.focus(); } };
+      // messaggio WhatsApp: frase d'apertura + «etichetta: valore» per ogni campo compilato
+      const apriWhatsApp = () => {
+        const url = linkWhatsApp(form);
+        const riapri = $(".riapri", box);
+        if (url) {
+          if (riapri) riapri.href = url;
+          const w = window.open(url, "_blank", "noopener");
+          if (!w) location.href = url;  // finestra bloccata: si apre nella stessa scheda
+        }
+      };
+      if (!form.dataset.api) { apriWhatsApp(); mostra(); return; }
+
+      // Registro prenotazioni: la richiesta va direttamente al locale; se non parte, WhatsApp come riserva
+      const bottone = $('button[type="submit"]', form);
+      if (bottone.disabled) return;  // doppio tocco
+      bottone.disabled = true;
+      const dati = Object.fromEntries(new FormData(form));
+      if (form.dataset.tipo === "cantina") { dati.tipo_evento = dati.tipo; }
+      dati.tipo = form.dataset.tipo;
+      dati.lingua = document.documentElement.lang === "en" ? "en" : "it";
+      const ctrl = "AbortController" in window ? new AbortController() : null;
+      const timer = setTimeout(() => ctrl && ctrl.abort(), 12000);
+      fetch(form.dataset.api, { method: "POST", headers: { "Content-Type": "application/json" },
+                                body: JSON.stringify(dati), signal: ctrl ? ctrl.signal : undefined })
+        .then(r => r.json().then(j => ({ ok: r.ok && j.ok })))
+        .catch(() => ({ ok: false }))
+        .then(({ ok }) => {
+          clearTimeout(timer);
+          bottone.disabled = false;
+          if (!ok) {
+            const t = esito && $(".esito-testo", esito), w = esito && $(".esito-wa", esito);
+            if (t && esito.dataset.errore) t.textContent = esito.dataset.errore;
+            if (w) w.hidden = false;
+            apriWhatsApp();
+          }
+          mostra();
+        });
     });
     form.addEventListener("input", e => {
       const c = e.target.closest(".campo");
@@ -123,8 +151,9 @@
 
 // Menù delle feste: dopo la data indicata la sezione si nasconde da sola (anche se nessuno ricostruisce il sito)
 (function () {
-  var s = document.querySelector("[data-fino]");
-  if (!s) return;
   var d = new Date(), p = function (n) { return String(n).padStart(2, "0"); };
-  if (d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate()) >= s.getAttribute("data-fino")) s.classList.add("finito");
+  var oggi = d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate());
+  document.querySelectorAll("[data-fino]").forEach(function (s) {
+    if (oggi >= s.getAttribute("data-fino")) s.classList.add("finito");
+  });
 })();

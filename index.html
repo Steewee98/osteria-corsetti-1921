@@ -14,7 +14,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Ultra&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
 <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
-<link rel="stylesheet" href="assets/stile.css?v=f50076b4">
+<link rel="stylesheet" href="assets/stile.css?v=805915c8">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Osteria Corsetti 1921", "servesCuisine": ["Romana", "Italiana"], "foundingDate": "1921", "address": {"@type": "PostalAddress", "streetAddress": "Piazza di San Cosimato 27", "addressLocality": "Roma", "postalCode": "00153", "addressCountry": "IT"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.88768, "longitude": 12.46945}, "hasMenu": "menu.html", "acceptsReservations": true, "description": "Cucina romana di famiglia in Piazza di San Cosimato, a Trastevere. Prenotate un tavolo o scriveteci.", "telephone": "+39 06 580 9009"}</script>
 </head>
 <body>
@@ -124,29 +124,36 @@
 </section>
 
 
-<section class="sez natale-sez" id="natale" aria-labelledby="t-natale" data-fino="2026-12-26">
+<section class="sez natale-sez" id="natale" aria-labelledby="t-natale" data-fino="2027-01-01">
   <div class="wrap">
     <div class="natura appare" aria-hidden="true">
       <img src="assets/img/natura-natale.webp" alt="" width="800" height="523" loading="lazy">
     </div>
     <div class="appare">
       <img class="rametto" src="assets/img/rametto-natale.webp" alt="" width="600" height="168" loading="lazy">
-      <p class="occhiello">24 e 25 dicembre</p>
-      <h2 class="titolo-sez" id="t-natale">I menù di Natale in osteria</h2>
-      <p class="testo-sez">Per la Vigilia e il Pranzo di Natale vi aspettiamo a Trastevere con due menù alla carta. Scegliete liberamente i vostri piatti preferiti della tradizione romana.</p>
-      <ul class="natale-menu"><li class="natale-voce">
+      <p class="occhiello">24, 25 e 31 dicembre</p>
+      <h2 class="titolo-sez" id="t-natale">Le feste in osteria</h2>
+      <p class="testo-sez">Per la Vigilia e il pranzo di Natale vi aspettiamo con il menù alla carta della tradizione romana. Per il Cenone di Capodanno vi proponiamo un menù fisso, con vini laziali a scelta.</p>
+      <ul class="natale-menu"><li class="natale-voce" data-fino="2026-12-26">
           <span class="giorno" aria-hidden="true">24</span>
           <div>
             <p>Vigilia di Natale: piatti di pesce, baccalà fritto, spaghetti alle vongole.</p>
             <a class="btn btn-ocra" href="assets/natale/menu-vigilia-natale-it.pdf" download><i class="ph ph-file-pdf" aria-hidden="true"></i>Scaricate il menù</a>
             <p class="lingue">Disponibile anche in: <a href="assets/natale/menu-vigilia-natale-en.pdf" hreflang="en" download>English</a> · <a href="assets/natale/menu-vigilia-natale-es.pdf" hreflang="es" download>Español</a></p>
           </div>
-        </li><li class="natale-voce">
+        </li><li class="natale-voce" data-fino="2026-12-26">
           <span class="giorno" aria-hidden="true">25</span>
           <div>
             <p>Pranzo di Natale: carciofo alla giudia, lasagna, Trippa foodish e agnello.</p>
             <a class="btn btn-ocra" href="assets/natale/menu-pranzo-natale-it.pdf" download><i class="ph ph-file-pdf" aria-hidden="true"></i>Scaricate il menù</a>
             <p class="lingue">Disponibile anche in: <a href="assets/natale/menu-pranzo-natale-en.pdf" hreflang="en" download>English</a> · <a href="assets/natale/menu-pranzo-natale-es.pdf" hreflang="es" download>Español</a></p>
+          </div>
+        </li><li class="natale-voce" data-fino="2027-01-01">
+          <span class="giorno" aria-hidden="true">31</span>
+          <div>
+            <p>Cenone di Capodanno: ravioli al tartufo e ricotta, guancia di manzo brasata al vino rosso, tortino al cioccolato dal cuore caldo. 100 euro a persona.</p>
+            <a class="btn btn-ocra" href="assets/natale/menu-capodanno-it.pdf" download><i class="ph ph-file-pdf" aria-hidden="true"></i>Scaricate il menù</a>
+            <p class="lingue">Disponibile anche in: <a href="assets/natale/menu-capodanno-en.pdf" hreflang="en" download>English</a></p>
           </div>
         </li></ul>
       <p class="natale-prenota"><a href="#prenota">Prenotate il vostro tavolo dal modulo sul sito o scriveteci su WhatsApp.</a></p>
@@ -254,9 +261,11 @@
           <fieldset class="campo largo"><legend>Persone</legend><div class="persone"><label><input type="radio" name="persone" value="1" required><span>1</span></label><label><input type="radio" name="persone" value="2" checked><span>2</span></label><label><input type="radio" name="persone" value="3"><span>3</span></label><label><input type="radio" name="persone" value="4"><span>4</span></label><label><input type="radio" name="persone" value="5"><span>5</span></label><label><input type="radio" name="persone" value="6"><span>6</span></label><label><input type="radio" name="persone" value="7+"><span>7+</span></label></div><span class="err">Campo da compilare</span></fieldset>
           <div class="campo"><label for="p-nome">Nome e cognome</label><input id="p-nome" name="nome" autocomplete="name" required aria-describedby="p-nome-err"><span class="err" id="p-nome-err">Campo da compilare</span></div>
           <div class="campo"><label for="p-tel">Telefono</label><input id="p-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel" data-tel required aria-describedby="p-tel-err"><span class="err" id="p-tel-err">Scrivete un numero di telefono</span></div>
+          
           <div class="campo largo"><label for="p-note">Note <small>(facoltativo)</small></label><textarea id="p-note" name="note" placeholder="Es. allergie, intolleranze, seggiolone"></textarea><span class="err" id="p-note-err">Campo da compilare</span></div>
         </div>
         <button class="btn btn-ocra" type="submit"><i class="ph ph-whatsapp-logo" aria-hidden="true"></i>Prenotate un tavolo</button>
+        
         <p class="nota-bozza">Si apre WhatsApp con il messaggio già pronto.</p>
       </form>
       <div class="esito" role="status"><i class="ph ph-check-circle" aria-hidden="true"></i><p>WhatsApp si è aperto con la vostra richiesta già compilata. Premete Invia nella chat e vi confermeremo il tavolo appena possibile.</p><p><a class="riapri" href="#" rel="noopener">Riaprite WhatsApp</a></p></div>
@@ -300,6 +309,6 @@
   </div>
 </footer>
 <a class="wa" href="https://wa.me/393429222442" rel="noopener" aria-label="Scriveteci su WhatsApp"><i class="ph-fill ph-whatsapp-logo" aria-hidden="true"></i></a>
-<script src="assets/sito.js?v=f50076b4" defer></script>
+<script src="assets/sito.js?v=805915c8" defer></script>
 </body>
 </html>

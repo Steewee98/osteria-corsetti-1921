@@ -14,7 +14,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Ultra&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
 <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
-<link rel="stylesheet" href="../assets/stile.css?v=f50076b4">
+<link rel="stylesheet" href="../assets/stile.css?v=805915c8">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Osteria Corsetti 1921", "servesCuisine": ["Romana", "Italiana"], "foundingDate": "1921", "address": {"@type": "PostalAddress", "streetAddress": "Piazza di San Cosimato 27", "addressLocality": "Roma", "postalCode": "00153", "addressCountry": "IT"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.88768, "longitude": 12.46945}, "hasMenu": "menu.html", "acceptsReservations": true, "description": "Family Roman cooking in Piazza di San Cosimato, Trastevere. Book a table or message us.", "telephone": "+39 06 580 9009"}</script>
 </head>
 <body>
@@ -124,29 +124,36 @@
 </section>
 
 
-<section class="sez natale-sez" id="natale" aria-labelledby="t-natale" data-fino="2026-12-26">
+<section class="sez natale-sez" id="natale" aria-labelledby="t-natale" data-fino="2027-01-01">
   <div class="wrap">
     <div class="natura appare" aria-hidden="true">
       <img src="../assets/img/natura-natale.webp" alt="" width="800" height="523" loading="lazy">
     </div>
     <div class="appare">
       <img class="rametto" src="../assets/img/rametto-natale.webp" alt="" width="600" height="168" loading="lazy">
-      <p class="occhiello">December 24 and 25</p>
-      <h2 class="titolo-sez" id="t-natale">Christmas menus at the osteria</h2>
-      <p class="testo-sez">For Christmas Eve and Christmas Day we welcome you in Trastevere with two à la carte menus. Choose your favorite traditional Roman dishes freely.</p>
-      <ul class="natale-menu"><li class="natale-voce">
+      <p class="occhiello">24, 25 and 31 December</p>
+      <h2 class="titolo-sez" id="t-natale">The holidays at the osteria</h2>
+      <p class="testo-sez">On Christmas Eve and Christmas Day we welcome you with an à la carte menu of traditional Roman dishes. For New Year&#x27;s Eve dinner we offer a set menu, with your choice of wines from Lazio.</p>
+      <ul class="natale-menu"><li class="natale-voce" data-fino="2026-12-26">
           <span class="giorno" aria-hidden="true">24</span>
           <div>
             <p>Christmas Eve: seafood dishes, fried salt cod, spaghetti with clams.</p>
             <a class="btn btn-ocra" href="../assets/natale/menu-vigilia-natale-en.pdf" download><i class="ph ph-file-pdf" aria-hidden="true"></i>Download the menu</a>
             <p class="lingue">Also available in: <a href="../assets/natale/menu-vigilia-natale-it.pdf" hreflang="it" download>Italiano</a> · <a href="../assets/natale/menu-vigilia-natale-es.pdf" hreflang="es" download>Español</a></p>
           </div>
-        </li><li class="natale-voce">
+        </li><li class="natale-voce" data-fino="2026-12-26">
           <span class="giorno" aria-hidden="true">25</span>
           <div>
             <p>Christmas Lunch: Jewish-style artichoke, lasagna, Trippa foodish and rack of lamb.</p>
             <a class="btn btn-ocra" href="../assets/natale/menu-pranzo-natale-en.pdf" download><i class="ph ph-file-pdf" aria-hidden="true"></i>Download the menu</a>
             <p class="lingue">Also available in: <a href="../assets/natale/menu-pranzo-natale-it.pdf" hreflang="it" download>Italiano</a> · <a href="../assets/natale/menu-pranzo-natale-es.pdf" hreflang="es" download>Español</a></p>
+          </div>
+        </li><li class="natale-voce" data-fino="2027-01-01">
+          <span class="giorno" aria-hidden="true">31</span>
+          <div>
+            <p>New Year&#x27;s Eve dinner: truffle and ricotta ravioli, beef cheek braised in red wine, chocolate lava cake. 100 euros per person.</p>
+            <a class="btn btn-ocra" href="../assets/natale/menu-capodanno-en.pdf" download><i class="ph ph-file-pdf" aria-hidden="true"></i>Download the menu</a>
+            <p class="lingue">Also available in: <a href="../assets/natale/menu-capodanno-it.pdf" hreflang="it" download>Italiano</a></p>
           </div>
         </li></ul>
       <p class="natale-prenota"><a href="#prenota">Book your table using the website form or message us on WhatsApp.</a></p>
@@ -254,9 +261,11 @@
           <fieldset class="campo largo"><legend>Guests</legend><div class="persone"><label><input type="radio" name="persone" value="1" required><span>1</span></label><label><input type="radio" name="persone" value="2" checked><span>2</span></label><label><input type="radio" name="persone" value="3"><span>3</span></label><label><input type="radio" name="persone" value="4"><span>4</span></label><label><input type="radio" name="persone" value="5"><span>5</span></label><label><input type="radio" name="persone" value="6"><span>6</span></label><label><input type="radio" name="persone" value="7+"><span>7+</span></label></div><span class="err">Please fill in this field</span></fieldset>
           <div class="campo"><label for="p-nome">Full name</label><input id="p-nome" name="nome" autocomplete="name" required aria-describedby="p-nome-err"><span class="err" id="p-nome-err">Please fill in this field</span></div>
           <div class="campo"><label for="p-tel">Phone</label><input id="p-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel" data-tel required aria-describedby="p-tel-err"><span class="err" id="p-tel-err">Please enter a phone number</span></div>
+          
           <div class="campo largo"><label for="p-note">Notes <small>(optional)</small></label><textarea id="p-note" name="note" placeholder="E.g. allergies, intolerances, high chair"></textarea><span class="err" id="p-note-err">Please fill in this field</span></div>
         </div>
         <button class="btn btn-ocra" type="submit"><i class="ph ph-whatsapp-logo" aria-hidden="true"></i>Book a table</button>
+        
         <p class="nota-bozza">Opens WhatsApp with a pre-filled message.</p>
       </form>
       <div class="esito" role="status"><i class="ph ph-check-circle" aria-hidden="true"></i><p>WhatsApp has opened with your request already written. Press Send in the chat and we will confirm your table as soon as possible.</p><p><a class="riapri" href="#" rel="noopener">Open WhatsApp again</a></p></div>
@@ -300,6 +309,6 @@
   </div>
 </footer>
 <a class="wa" href="https://wa.me/393429222442" rel="noopener" aria-label="Message on WhatsApp"><i class="ph-fill ph-whatsapp-logo" aria-hidden="true"></i></a>
-<script src="../assets/sito.js?v=f50076b4" defer></script>
+<script src="../assets/sito.js?v=805915c8" defer></script>
 </body>
 </html>

@@ -525,9 +525,10 @@ fieldset.campo{border:0;margin:0;padding:0;min-width:0}
 .natale-voce .lingue a{color:var(--blu);text-underline-offset:3px}
 .natale-prenota{margin:26px 0 0}
 .natale-prenota a{color:var(--blu);font-weight:500;text-underline-offset:4px}
-.natale-sez.finito{display:none}
+.natale-sez.finito,.natale-voce.finito{display:none}
 @media (max-width:860px){
   .natale-sez .wrap{grid-template-columns:1fr}
   .natura{max-width:380px}
   .natale-sez .rametto{display:none}
 }
+.miele{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
