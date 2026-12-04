@@ -157,3 +157,20 @@
     if (oggi >= s.getAttribute("data-fino")) s.classList.add("finito");
   });
 })();
+
+// Diario: i video brevi partono muti solo quando sono sullo schermo; con «meno movimento» restano fermi sulla copertina
+(function () {
+  var v = document.querySelectorAll("video[data-auto]");
+  if (!v.length || !("IntersectionObserver" in window)) return;
+  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    v.forEach(function (x) { x.setAttribute("controls", ""); });
+    return;
+  }
+  var oss = new IntersectionObserver(function (voci) {
+    voci.forEach(function (e) {
+      if (e.isIntersecting) { var p = e.target.play(); if (p && p.catch) p.catch(function () {}); }
+      else e.target.pause();
+    });
+  }, { threshold: 0.25 });
+  v.forEach(function (x) { oss.observe(x); });
+})();

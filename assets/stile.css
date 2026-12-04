@@ -532,3 +532,22 @@ fieldset.campo{border:0;margin:0;padding:0;min-width:0}
   .natale-sez .rametto{display:none}
 }
 .miele{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+/* Diario: foto e video brevi del locale (04/12/2026). Griglia a mosaico, gli archi come nel resto del sito */
+.diario-sez{background:var(--carta)}
+.diario-testa{max-width:640px;margin-bottom:clamp(28px,4vw,48px)}
+.diario-testa .occhiello{text-transform:uppercase;letter-spacing:.22em;font-size:.8rem;color:var(--ocra);font-weight:600;margin:0 0 12px}
+.diario{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:clamp(92px,10.5vw,150px);grid-auto-flow:dense;gap:clamp(10px,1.4vw,18px)}
+.d-voce{margin:0;overflow:hidden;border-radius:var(--r);background:var(--tinta);box-shadow:0 14px 34px -22px rgba(28,39,82,.45)}
+.d-voce img,.d-voce video{width:100%;height:100%;object-fit:cover;display:block}
+.d-alto{grid-column:span 2;grid-row:span 4}
+.d-medio{grid-column:span 2;grid-row:span 3}
+.d-basso{grid-column:span 2;grid-row:span 2}
+.d-largo{grid-column:span 4;grid-row:span 2}
+.d-arco{border-radius:999px 999px var(--r) var(--r)}
+@media (max-width:760px){
+  .diario{grid-template-columns:repeat(2,1fr);grid-auto-rows:clamp(88px,24vw,130px)}
+  .d-alto,.d-medio,.d-basso{grid-column:span 1;grid-row:span 3}
+  .d-largo{grid-column:span 2;grid-row:span 2}
+  .d-coda{grid-column:span 2;grid-row:span 2}
+}
