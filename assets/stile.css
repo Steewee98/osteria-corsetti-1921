@@ -551,3 +551,5 @@ fieldset.campo{border:0;margin:0;padding:0;min-width:0}
   .d-largo{grid-column:span 2;grid-row:span 2}
   .d-coda{grid-column:span 2;grid-row:span 2}
 }
+
+.coppia .f-alta video{width:100%;height:100%;object-fit:cover;display:block}
