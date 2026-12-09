@@ -53,21 +53,21 @@
     <div class="appare"><h2 class="titolo-sez" id="t-rich">Richiedete la Cantina</h2><p class="testo-sez">Scriveteci la data, il numero di ospiti e cosa avete in mente per il vostro evento. Il messaggio partirà direttamente da WhatsApp e vi risponderemo al più presto con una proposta dedicata.</p>
       <div class="contatti-rapidi"><a class="btn btn-linea" href="https://wa.me/393429222442" rel="noopener"><i class="ph ph-whatsapp-logo" aria-hidden="true"></i>Scriveteci su WhatsApp</a></div></div>
     <div class="modulo appare">
-      <form data-modulo data-wa="393429222442" data-intro="Salve, vorrei una proposta per la Cantina degli Artisti." novalidate>
+      <form data-modulo data-wa="393429222442" data-intro="Salve, vorrei una proposta per la Cantina degli Artisti." data-api="https://registro.corsetti1921.com/api/prenota" data-tipo="cantina" novalidate>
         <div class="campi">
           <div class="campo"><label for="c-tipo">Tipo di evento</label><select id="c-tipo" name="tipo" required aria-describedby="c-tipo-err"><option value="">Scegliete</option><option>Cena privata</option><option>Evento aziendale</option><option>Riunione</option><option>Corso o workshop</option><option>Serata partita</option><option>Altro</option></select><span class="err" id="c-tipo-err">Campo da compilare</span></div>
           <div class="campo"><label for="c-data">Data</label><input id="c-data" name="data" type="date" required aria-describedby="c-data-err"><span class="err" id="c-data-err">Campo da compilare</span></div>
           <div class="campo"><label for="c-ospiti">Numero di persone</label><input id="c-ospiti" name="ospiti" type="number" min="1" max="40" inputmode="numeric" required aria-describedby="c-ospiti-err"><span class="err" id="c-ospiti-err">Campo da compilare</span></div>
           <div class="campo"><label for="c-nome">Nome e cognome</label><input id="c-nome" name="nome" autocomplete="name" required aria-describedby="c-nome-err"><span class="err" id="c-nome-err">Campo da compilare</span></div>
           <div class="campo"><label for="c-tel">Telefono</label><input id="c-tel" name="telefono" type="tel" autocomplete="tel" data-tel required aria-describedby="c-tel-err"><span class="err" id="c-tel-err">Scrivete un numero di telefono</span></div>
-          <div class="campo"><label for="c-mail">Email <small>(facoltativo)</small></label><input id="c-mail" name="email" type="email" autocomplete="email" aria-describedby="c-mail-err"><span class="err" id="c-mail-err">Controllate l&#x27;indirizzo email</span></div>
+          <div class="campo"><label for="c-mail">Email</label><input id="c-mail" name="email" type="email" autocomplete="email" required aria-describedby="c-mail-err"><span class="err" id="c-mail-err">Controllate l&#x27;indirizzo email</span></div>
           <div class="campo largo"><label for="c-msg">Messaggio <small>(facoltativo)</small></label><textarea id="c-msg" name="messaggio"></textarea><span class="err" id="c-msg-err">Campo da compilare</span></div>
         </div>
         <button class="btn btn-ocra" type="submit"><i class="ph ph-whatsapp-logo" aria-hidden="true"></i>Inviate la richiesta</button>
-        
-        <p class="nota-bozza">Si apre WhatsApp con il messaggio già pronto.</p>
+        <div class="miele" aria-hidden="true"><label>Sito web<input name="sito_web" tabindex="-1" autocomplete="off"></label></div>
+        <p class="nota-bozza">Riceverete la conferma della prenotazione all&#x27;indirizzo email indicato.</p>
       </form>
-      <div class="esito" role="status"><i class="ph ph-check-circle" aria-hidden="true"></i><p>WhatsApp si è aperto con il riepilogo della vostra richiesta per la Cantina degli Artisti. Premete Invia nella chat e vi ricontatteremo appena possibile con una proposta.</p><p><a class="riapri" href="#" rel="noopener">Riaprite WhatsApp</a></p></div>
+      <div class="esito" role="status" data-errore="La richiesta non è partita. Si apre WhatsApp con il messaggio già pronto: inviatelo da lì."><i class="ph ph-check-circle" aria-hidden="true"></i><p class="esito-testo">Grazie, la vostra richiesta per la Cantina degli Artisti è stata registrata. Riceverete subito un&#x27;email di riepilogo e vi risponderemo a breve per confermare la disponibilità della sala.</p><p class="esito-wa" hidden><a class="riapri" href="#" rel="noopener">Riaprite WhatsApp</a></p></div>
     </div>
   </div>
 </section>

@@ -290,21 +290,21 @@
       </div>
     </div>
     <div class="modulo appare">
-      <form data-modulo data-wa="393429222442" data-intro="Salve, vorrei prenotare un tavolo all&#x27;Osteria Corsetti 1921." novalidate>
+      <form data-modulo data-wa="393429222442" data-intro="Salve, vorrei prenotare un tavolo all&#x27;Osteria Corsetti 1921." data-api="https://registro.corsetti1921.com/api/prenota" data-tipo="tavolo" novalidate>
         <div class="campi">
           <div class="campo"><label for="p-giorno">Giorno</label><input id="p-giorno" name="giorno" type="date" required aria-describedby="p-giorno-err"><span class="err" id="p-giorno-err">Campo da compilare</span></div>
           <div class="campo"><label for="p-ora">Ora</label><select id="p-ora" name="ora" required aria-describedby="p-ora-err"><option value="">Scegliete</option><option>11:30</option><option>11:45</option><option>12:00</option><option>12:15</option><option>12:30</option><option>12:45</option><option>13:00</option><option>13:15</option><option>13:30</option><option>13:45</option><option>14:00</option><option>14:15</option><option>14:30</option><option>18:00</option><option>18:15</option><option>18:30</option><option>18:45</option><option>19:00</option><option>19:15</option><option>19:30</option><option>19:45</option><option>20:00</option><option>20:15</option><option>20:30</option><option>20:45</option><option>21:00</option><option>21:15</option><option>21:30</option></select><span class="err" id="p-ora-err">Campo da compilare</span></div>
           <fieldset class="campo largo"><legend>Persone</legend><div class="persone"><label><input type="radio" name="persone" value="1" required><span>1</span></label><label><input type="radio" name="persone" value="2" checked><span>2</span></label><label><input type="radio" name="persone" value="3"><span>3</span></label><label><input type="radio" name="persone" value="4"><span>4</span></label><label><input type="radio" name="persone" value="5"><span>5</span></label><label><input type="radio" name="persone" value="6"><span>6</span></label><label><input type="radio" name="persone" value="7+"><span>7+</span></label></div><span class="err">Campo da compilare</span></fieldset>
           <div class="campo"><label for="p-nome">Nome e cognome</label><input id="p-nome" name="nome" autocomplete="name" required aria-describedby="p-nome-err"><span class="err" id="p-nome-err">Campo da compilare</span></div>
           <div class="campo"><label for="p-tel">Telefono</label><input id="p-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel" data-tel required aria-describedby="p-tel-err"><span class="err" id="p-tel-err">Scrivete un numero di telefono</span></div>
-          
+          <div class="campo"><label for="p-mail">Email</label><input id="p-mail" name="email" type="email" autocomplete="email" required aria-describedby="p-mail-err"><span class="err" id="p-mail-err">Controllate l&#x27;indirizzo email</span></div>
           <div class="campo largo"><label for="p-note">Note <small>(facoltativo)</small></label><textarea id="p-note" name="note" placeholder="Es. allergie, intolleranze, seggiolone"></textarea><span class="err" id="p-note-err">Campo da compilare</span></div>
         </div>
         <button class="btn btn-ocra" type="submit"><i class="ph ph-whatsapp-logo" aria-hidden="true"></i>Prenotate un tavolo</button>
-        
-        <p class="nota-bozza">Si apre WhatsApp con il messaggio già pronto.</p>
+        <div class="miele" aria-hidden="true"><label>Sito web<input name="sito_web" tabindex="-1" autocomplete="off"></label></div>
+        <p class="nota-bozza">Riceverete la conferma della prenotazione all&#x27;indirizzo email indicato.</p>
       </form>
-      <div class="esito" role="status"><i class="ph ph-check-circle" aria-hidden="true"></i><p>WhatsApp si è aperto con la vostra richiesta già compilata. Premete Invia nella chat e vi confermeremo il tavolo appena possibile.</p><p><a class="riapri" href="#" rel="noopener">Riaprite WhatsApp</a></p></div>
+      <div class="esito" role="status" data-errore="La richiesta non è partita. Si apre WhatsApp con il messaggio già pronto: inviatelo da lì."><i class="ph ph-check-circle" aria-hidden="true"></i><p class="esito-testo">Grazie, abbiamo ricevuto la vostra richiesta. Vi abbiamo inviato un&#x27;email di riepilogo e vi scriveremo a breve per la conferma del tavolo.</p><p class="esito-wa" hidden><a class="riapri" href="#" rel="noopener">Riaprite WhatsApp</a></p></div>
     </div>
   </div>
 </section>

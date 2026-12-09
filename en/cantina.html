@@ -53,21 +53,21 @@
     <div class="appare"><h2 class="titolo-sez" id="t-rich">Request the Cantina</h2><p class="testo-sez">Let us know the date, the number of guests and what you have in mind for your private event. Your enquiry will be sent via WhatsApp and we will reply shortly with a tailored proposal.</p>
       <div class="contatti-rapidi"><a class="btn btn-linea" href="https://wa.me/393429222442" rel="noopener"><i class="ph ph-whatsapp-logo" aria-hidden="true"></i>Message on WhatsApp</a></div></div>
     <div class="modulo appare">
-      <form data-modulo data-wa="393429222442" data-intro="Hello, I would like a proposal for the Cantina degli Artisti." novalidate>
+      <form data-modulo data-wa="393429222442" data-intro="Hello, I would like a proposal for the Cantina degli Artisti." data-api="https://registro.corsetti1921.com/api/prenota" data-tipo="cantina" novalidate>
         <div class="campi">
           <div class="campo"><label for="c-tipo">Type of event</label><select id="c-tipo" name="tipo" required aria-describedby="c-tipo-err"><option value="">Choose</option><option>Private dinner</option><option>Company event</option><option>Meeting</option><option>Course or workshop</option><option>Match night</option><option>Other</option></select><span class="err" id="c-tipo-err">Please fill in this field</span></div>
           <div class="campo"><label for="c-data">Date</label><input id="c-data" name="data" type="date" required aria-describedby="c-data-err"><span class="err" id="c-data-err">Please fill in this field</span></div>
           <div class="campo"><label for="c-ospiti">Number of guests</label><input id="c-ospiti" name="ospiti" type="number" min="1" max="40" inputmode="numeric" required aria-describedby="c-ospiti-err"><span class="err" id="c-ospiti-err">Please fill in this field</span></div>
           <div class="campo"><label for="c-nome">Full name</label><input id="c-nome" name="nome" autocomplete="name" required aria-describedby="c-nome-err"><span class="err" id="c-nome-err">Please fill in this field</span></div>
           <div class="campo"><label for="c-tel">Phone</label><input id="c-tel" name="telefono" type="tel" autocomplete="tel" data-tel required aria-describedby="c-tel-err"><span class="err" id="c-tel-err">Please enter a phone number</span></div>
-          <div class="campo"><label for="c-mail">Email <small>(optional)</small></label><input id="c-mail" name="email" type="email" autocomplete="email" aria-describedby="c-mail-err"><span class="err" id="c-mail-err">Please check the email address</span></div>
+          <div class="campo"><label for="c-mail">Email</label><input id="c-mail" name="email" type="email" autocomplete="email" required aria-describedby="c-mail-err"><span class="err" id="c-mail-err">Please check the email address</span></div>
           <div class="campo largo"><label for="c-msg">Message <small>(optional)</small></label><textarea id="c-msg" name="messaggio"></textarea><span class="err" id="c-msg-err">Please fill in this field</span></div>
         </div>
         <button class="btn btn-ocra" type="submit"><i class="ph ph-whatsapp-logo" aria-hidden="true"></i>Send request</button>
-        
-        <p class="nota-bozza">Opens WhatsApp with a pre-filled message.</p>
+        <div class="miele" aria-hidden="true"><label>Sito web<input name="sito_web" tabindex="-1" autocomplete="off"></label></div>
+        <p class="nota-bozza">You will receive your booking confirmation at the email address provided.</p>
       </form>
-      <div class="esito" role="status"><i class="ph ph-check-circle" aria-hidden="true"></i><p>WhatsApp has opened with the details of your enquiry for the Cantina degli Artisti. Press Send in the chat and we will get back to you as soon as possible with a proposal.</p><p><a class="riapri" href="#" rel="noopener">Open WhatsApp again</a></p></div>
+      <div class="esito" role="status" data-errore="Your request could not be sent. WhatsApp will open with the message ready: just send it from there."><i class="ph ph-check-circle" aria-hidden="true"></i><p class="esito-testo">Thank you, we have received your request for the Cantina degli Artisti. A summary has been sent to your email, and our team will be in touch shortly to confirm availability.</p><p class="esito-wa" hidden><a class="riapri" href="#" rel="noopener">Open WhatsApp again</a></p></div>
     </div>
   </div>
 </section>

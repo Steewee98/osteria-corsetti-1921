@@ -290,21 +290,21 @@
       </div>
     </div>
     <div class="modulo appare">
-      <form data-modulo data-wa="393429222442" data-intro="Hello, I would like to book a table at Osteria Corsetti 1921." novalidate>
+      <form data-modulo data-wa="393429222442" data-intro="Hello, I would like to book a table at Osteria Corsetti 1921." data-api="https://registro.corsetti1921.com/api/prenota" data-tipo="tavolo" novalidate>
         <div class="campi">
           <div class="campo"><label for="p-giorno">Date</label><input id="p-giorno" name="giorno" type="date" required aria-describedby="p-giorno-err"><span class="err" id="p-giorno-err">Please fill in this field</span></div>
           <div class="campo"><label for="p-ora">Time</label><select id="p-ora" name="ora" required aria-describedby="p-ora-err"><option value="">Choose</option><option>11:30</option><option>11:45</option><option>12:00</option><option>12:15</option><option>12:30</option><option>12:45</option><option>13:00</option><option>13:15</option><option>13:30</option><option>13:45</option><option>14:00</option><option>14:15</option><option>14:30</option><option>18:00</option><option>18:15</option><option>18:30</option><option>18:45</option><option>19:00</option><option>19:15</option><option>19:30</option><option>19:45</option><option>20:00</option><option>20:15</option><option>20:30</option><option>20:45</option><option>21:00</option><option>21:15</option><option>21:30</option></select><span class="err" id="p-ora-err">Please fill in this field</span></div>
           <fieldset class="campo largo"><legend>Guests</legend><div class="persone"><label><input type="radio" name="persone" value="1" required><span>1</span></label><label><input type="radio" name="persone" value="2" checked><span>2</span></label><label><input type="radio" name="persone" value="3"><span>3</span></label><label><input type="radio" name="persone" value="4"><span>4</span></label><label><input type="radio" name="persone" value="5"><span>5</span></label><label><input type="radio" name="persone" value="6"><span>6</span></label><label><input type="radio" name="persone" value="7+"><span>7+</span></label></div><span class="err">Please fill in this field</span></fieldset>
           <div class="campo"><label for="p-nome">Full name</label><input id="p-nome" name="nome" autocomplete="name" required aria-describedby="p-nome-err"><span class="err" id="p-nome-err">Please fill in this field</span></div>
           <div class="campo"><label for="p-tel">Phone</label><input id="p-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel" data-tel required aria-describedby="p-tel-err"><span class="err" id="p-tel-err">Please enter a phone number</span></div>
-          
+          <div class="campo"><label for="p-mail">Email</label><input id="p-mail" name="email" type="email" autocomplete="email" required aria-describedby="p-mail-err"><span class="err" id="p-mail-err">Please check the email address</span></div>
           <div class="campo largo"><label for="p-note">Notes <small>(optional)</small></label><textarea id="p-note" name="note" placeholder="E.g. allergies, intolerances, high chair"></textarea><span class="err" id="p-note-err">Please fill in this field</span></div>
         </div>
         <button class="btn btn-ocra" type="submit"><i class="ph ph-whatsapp-logo" aria-hidden="true"></i>Book a table</button>
-        
-        <p class="nota-bozza">Opens WhatsApp with a pre-filled message.</p>
+        <div class="miele" aria-hidden="true"><label>Sito web<input name="sito_web" tabindex="-1" autocomplete="off"></label></div>
+        <p class="nota-bozza">You will receive your booking confirmation at the email address provided.</p>
       </form>
-      <div class="esito" role="status"><i class="ph ph-check-circle" aria-hidden="true"></i><p>WhatsApp has opened with your request already written. Press Send in the chat and we will confirm your table as soon as possible.</p><p><a class="riapri" href="#" rel="noopener">Open WhatsApp again</a></p></div>
+      <div class="esito" role="status" data-errore="Your request could not be sent. WhatsApp will open with the message ready: just send it from there."><i class="ph ph-check-circle" aria-hidden="true"></i><p class="esito-testo">Thank you, we have received your request. We just sent you a summary email and will write back shortly to confirm your table.</p><p class="esito-wa" hidden><a class="riapri" href="#" rel="noopener">Open WhatsApp again</a></p></div>
     </div>
   </div>
 </section>
