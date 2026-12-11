@@ -56,7 +56,7 @@ p{margin:0}
 .lingua b{color:var(--blu)}
 .testata .btn{padding:11px 20px;font-size:.95rem}
 .apri-menu{display:none;background:none;border:0;color:var(--blu);font-size:1.8rem;padding:6px;cursor:pointer}
-@media (max-width:1360px){
+@media (max-width:1180px){
   .testata nav ul{flex-wrap:wrap;gap:4px 18px}
   .js .testata nav{position:fixed;inset:72px 0 auto 0;background:var(--carta);padding:8px var(--gutter) 28px;border-bottom:1px solid rgba(28,39,82,.12);transform:translateY(-120%);transition:transform .45s var(--ease),visibility .45s;visibility:hidden}
   .js .testata nav.aperto{transform:none;visibility:visible}
@@ -573,3 +573,9 @@ fieldset.campo{border:0;margin:0;padding:0;min-width:0}
   .cooking-sez .wrap,.cooking-dett .wrap{grid-template-columns:1fr}
   .cooking-foto{order:-1;max-width:300px}
 }
+/* Degustazioni in home (11/12/2026): foto a sinistra, fondo tinta per staccare dalla sezione del menù */
+.degu-sez{background:var(--carta)}
+.degu-sez .wrap{grid-template-columns:5fr 6fr}
+.degu-sez .cooking-foto .f-arco{transform:rotate(-2deg)}
+.degu-btn{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:900px){.degu-sez .wrap{grid-template-columns:1fr}}
