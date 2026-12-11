@@ -14,7 +14,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Ultra&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
 <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
-<link rel="stylesheet" href="../assets/stile.css?v=a7e1da60">
+<link rel="stylesheet" href="../assets/stile.css?v=f6557812">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Osteria Corsetti 1921", "servesCuisine": ["Romana", "Italiana"], "foundingDate": "1921", "address": {"@type": "PostalAddress", "streetAddress": "Piazza di San Cosimato 27", "addressLocality": "Roma", "postalCode": "00153", "addressCountry": "IT"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.88768, "longitude": 12.46945}, "hasMenu": "menu.html", "acceptsReservations": true, "description": "Family Roman cooking in Piazza di San Cosimato, Trastevere. Book a table or message us.", "telephone": "+39 06 580 9009"}</script>
 </head>
 <body>
@@ -23,7 +23,7 @@
 <header class="testata">
   <div class="wrap">
     <a class="marchio" href="index.html" aria-label="Osteria Corsetti 1921, Home"><span class="o">OSTERIA</span><span class="c">CORSETTI 1921</span></a>
-    <nav id="navigazione" aria-label="Pages"><ul><li><a href="menu.html">Menu</a></li><li><a href="cantina.html">Cantina degli Artisti</a></li><li><a href="chef.html">The Chef</a></li><li><a href="clienti.html">Our guests</a></li><li><a href="#recensioni">Reviews</a></li><li><a href="#dove">Find us</a></li></ul></nav>
+    <nav id="navigazione" aria-label="Pages"><ul><li><a href="menu.html">Menu</a></li><li><a href="cantina.html">Cantina degli Artisti</a></li><li><a href="chef.html">The Chef</a></li><li><a href="cooking.html">Cooking class</a></li><li><a href="clienti.html">Our guests</a></li><li><a href="#recensioni">Reviews</a></li><li><a href="#dove">Find us</a></li></ul></nav>
     <div class="destra">
       <a class="lingua" href="../index.html" hreflang="it" lang="it" aria-label="Italiano">IT / <b>EN</b></a>
       <a class="btn btn-ocra" href="#prenota">Book a table</a>
@@ -265,6 +265,20 @@
   </div>
 </section>
 
+
+<section class="sez cooking-sez" aria-labelledby="t-cooking">
+  <div class="wrap">
+    <div class="appare cooking-testo">
+      <p class="occhiello">Cook with us</p>
+      <h2 class="titolo-sez" id="t-cooking">Cooking classes at Corsetti</h2>
+      <p class="testo-sez">Osteria Corsetti holds classes on fresh pasta, meatballs, and lasagna, followed by a meal of what you have prepared. The cost is 60 euros per person, with wine included.</p>
+      <ul class="usi"><li>Fresh pasta</li><li>Meatballs</li><li>Lasagne</li></ul>
+      <a class="btn btn-ocra" href="cooking.html">See the classes<i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <div class="appare cooking-foto"><figure class="foto f-arco"><img src="../assets/img/piatto-polpette.webp" alt="meatballs in tomato sauce at Osteria Corsetti" style="object-position:50% 50%" loading="lazy"></figure></div>
+  </div>
+</section>
+
 <section class="sez" id="recensioni" aria-labelledby="t-rec">
   <div class="wrap">
     <h2 class="titolo-sez appare" id="t-rec">What our guests say</h2>
@@ -290,7 +304,7 @@
       </div>
     </div>
     <div class="modulo appare">
-      <form data-modulo data-wa="393429222442" data-intro="Hello, I would like to book a table at Osteria Corsetti 1921." data-api="https://registro.corsetti1921.com/api/prenota" data-tipo="tavolo" novalidate>
+      <form method="post" action="#" data-modulo data-wa="393429222442" data-intro="Hello, I would like to book a table at Osteria Corsetti 1921." data-api="https://registro.corsetti1921.com/api/prenota" data-tipo="tavolo" novalidate>
         <div class="campi">
           <div class="campo"><label for="p-giorno">Date</label><input id="p-giorno" name="giorno" type="date" required aria-describedby="p-giorno-err"><span class="err" id="p-giorno-err">Please fill in this field</span></div>
           <div class="campo"><label for="p-ora">Time</label><select id="p-ora" name="ora" required aria-describedby="p-ora-err"><option value="">Choose</option><option>11:30</option><option>11:45</option><option>12:00</option><option>12:15</option><option>12:30</option><option>12:45</option><option>13:00</option><option>13:15</option><option>13:30</option><option>13:45</option><option>14:00</option><option>14:15</option><option>14:30</option><option>18:00</option><option>18:15</option><option>18:30</option><option>18:45</option><option>19:00</option><option>19:15</option><option>19:30</option><option>19:45</option><option>20:00</option><option>20:15</option><option>20:30</option><option>20:45</option><option>21:00</option><option>21:15</option><option>21:30</option></select><span class="err" id="p-ora-err">Please fill in this field</span></div>
@@ -338,13 +352,13 @@
     </div>
     <div><h2>Pages</h2><ul>
       <li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li>
-      <li><a href="cantina.html">Cantina degli Artisti</a></li><li><a href="chef.html">The Chef</a></li><li><a href="clienti.html">Our guests</a></li><li><a href="index.html#prenota">Book a table</a></li></ul></div>
+      <li><a href="cantina.html">Cantina degli Artisti</a></li><li><a href="chef.html">The Chef</a></li><li><a href="clienti.html">Our guests</a></li><li><a href="cooking.html">Cooking class</a></li><li><a href="index.html#prenota">Book a table</a></li></ul></div>
     <div><h2>Contacts</h2><ul>
       <li>Piazza di San Cosimato 27, 00153 Roma</li><li><a href="tel:+39065809009">06 580 9009</a></li><li><a href="https://wa.me/393429222442" rel="noopener">WhatsApp</a></li></ul></div>
     <div class="fine"><span>&copy; Osteria Corsetti 1921</span><span>Trastevere, Roma</span></div>
   </div>
 </footer>
 <a class="wa" href="https://wa.me/393429222442" rel="noopener" aria-label="Message on WhatsApp"><i class="ph-fill ph-whatsapp-logo" aria-hidden="true"></i></a>
-<script src="../assets/sito.js?v=a7e1da60" defer></script>
+<script src="../assets/sito.js?v=f6557812" defer></script>
 </body>
 </html>

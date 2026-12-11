@@ -47,7 +47,7 @@ p{margin:0}
 .testata{position:sticky;top:0;z-index:50;background:rgba(248,248,245,.9);backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
 .testata.giu{border-bottom-color:rgba(28,39,82,.12)}
 .testata .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:24px}
-.testata nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0}
+.testata nav ul{display:flex;gap:14px;font-size:.95rem;list-style:none;margin:0;padding:0}
 .testata nav a{white-space:nowrap;text-decoration:none;font-weight:500;color:var(--blu);position:relative}
 .testata nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--ocra);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
 .testata nav a:hover::after,.testata nav a[aria-current]::after{transform:scaleX(1)}
@@ -56,7 +56,7 @@ p{margin:0}
 .lingua b{color:var(--blu)}
 .testata .btn{padding:11px 20px;font-size:.95rem}
 .apri-menu{display:none;background:none;border:0;color:var(--blu);font-size:1.8rem;padding:6px;cursor:pointer}
-@media (max-width:1180px){
+@media (max-width:1360px){
   .testata nav ul{flex-wrap:wrap;gap:4px 18px}
   .js .testata nav{position:fixed;inset:72px 0 auto 0;background:var(--carta);padding:8px var(--gutter) 28px;border-bottom:1px solid rgba(28,39,82,.12);transform:translateY(-120%);transition:transform .45s var(--ease),visibility .45s;visibility:hidden}
   .js .testata nav.aperto{transform:none;visibility:visible}
@@ -553,3 +553,23 @@ fieldset.campo{border:0;margin:0;padding:0;min-width:0}
 }
 
 .coppia .f-alta video{width:100%;height:100%;object-fit:cover;display:block}
+
+/* Cooking class: pagina dedicata e blocco in home */
+.cooking-pag .occhiello,.cooking-sez .occhiello{text-transform:uppercase;letter-spacing:.22em;font-size:.8rem;color:var(--ocra);font-weight:600;margin:0 0 14px}
+.cooking-pag h1{max-width:14ch;text-wrap:balance}
+.cooking-pag .quaranta b{font-size:clamp(3.4rem,7vw,5.6rem)}
+.cooking-sez{background:var(--carta);position:relative;overflow:hidden}
+.cooking-sez .wrap{display:grid;grid-template-columns:6fr 5fr;gap:clamp(32px,6vw,100px);align-items:center}
+.cooking-sez .usi li{border-color:rgba(28,39,82,.28);color:var(--blu)}
+.cooking-foto{justify-self:center;width:100%;max-width:400px}
+.cooking-foto .f-arco{transform:rotate(2deg);width:100%;max-width:none}
+.cooking-foto video{width:100%;height:100%;object-fit:cover;display:block}
+.cop-cantina video{width:100%;height:100%;object-fit:cover;display:block}
+.cooking-dett .wrap{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,6vw,90px);align-items:center}
+.dett-lista{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:1px solid rgba(28,39,82,.15)}
+.dett-lista li{display:flex;gap:16px;align-items:center;padding:20px 4px;border-bottom:1px solid rgba(28,39,82,.15);font-size:1.1rem;color:var(--blu)}
+.dett-lista i{font-size:1.7rem;color:var(--ocra);flex:none}
+@media (max-width:860px){
+  .cooking-sez .wrap,.cooking-dett .wrap{grid-template-columns:1fr}
+  .cooking-foto{order:-1;max-width:300px}
+}

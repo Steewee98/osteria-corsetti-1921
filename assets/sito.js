@@ -89,8 +89,10 @@
         const riapri = $(".riapri", box);
         if (url) {
           if (riapri) riapri.href = url;
-          const w = window.open(url, "_blank", "noopener");
-          if (!w) location.href = url;  // finestra bloccata: si apre nella stessa scheda
+          // senza «noopener» nelle opzioni: con quello window.open restituisce sempre null e la pagina se ne andava
+          const w = window.open(url, "_blank");
+          if (w) w.opener = null;
+          else location.href = url;  // finestra bloccata: si apre nella stessa scheda
         }
       };
       if (!form.dataset.api) { apriWhatsApp(); mostra(); return; }
@@ -100,7 +102,7 @@
       if (bottone.disabled) return;  // doppio tocco
       bottone.disabled = true;
       const dati = Object.fromEntries(new FormData(form));
-      if (form.dataset.tipo === "cantina") { dati.tipo_evento = dati.tipo; }
+      if (form.dataset.tipo === "cantina" || form.dataset.tipo === "cooking") { dati.tipo_evento = dati.tipo; }
       dati.tipo = form.dataset.tipo;
       dati.lingua = document.documentElement.lang === "en" ? "en" : "it";
       const ctrl = "AbortController" in window ? new AbortController() : null;
