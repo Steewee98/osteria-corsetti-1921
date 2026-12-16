@@ -75,7 +75,7 @@ p{margin:0}
 .hero .sotto{font-size:clamp(1.05rem,1.4vw,1.28rem);color:var(--tenue);max-width:36ch;margin:22px 0 34px}
 .azioni{display:flex;gap:12px;flex-wrap:wrap}
 .foto-hero{order:2;margin:0;justify-self:end;width:100%;max-width:560px;height:min(calc(100svh - 72px - 150px),760px);min-height:420px;border-radius:999px 999px 22px 22px;overflow:hidden;position:relative;background:var(--blu);box-shadow:0 40px 60px -40px rgba(28,39,82,.75)}
-.hero .mare{position:absolute;left:0;right:0;bottom:0;height:120px;background:url(img/pt-onde.png) repeat-x left bottom/auto 120px;opacity:.5;pointer-events:none}
+.hero .mare{position:absolute;left:0;right:0;bottom:0;height:120px;background:url(img/pt-onde.webp) repeat-x left bottom/auto 120px;opacity:.5;pointer-events:none}
 .dal{position:absolute;left:calc(var(--gutter) * .3);bottom:56px;writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--display);font-size:.85rem;letter-spacing:.42em;color:var(--blu);opacity:.55} /* "DAL 1921" in verticale: viene dalla copertina del menù */
 @media (max-width:860px){
   .hero .wrap{grid-template-columns:1fr;gap:26px;min-height:0;padding-top:14px;padding-bottom:84px}
@@ -122,7 +122,7 @@ p{margin:0}
 
 /* cantina: blocco notte */
 .cantina-sez{background:var(--blu);color:#fff;overflow:hidden;position:relative}
-.cantina-sez::before{content:"";position:absolute;inset:auto 0 0 0;height:160px;background:url(img/pt-onde.png) repeat-x left bottom/auto 160px;opacity:.12;pointer-events:none}
+.cantina-sez::before{content:"";position:absolute;inset:auto 0 0 0;height:160px;background:url(img/pt-onde.webp) repeat-x left bottom/auto 160px;opacity:.12;pointer-events:none}
 .cantina-sez .wrap{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,6vw,100px);align-items:center;position:relative}
 .cornice{border-radius:999px 999px 24px 24px;overflow:hidden;background:var(--carta);padding:18px 18px 0;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
 .cantina-sez .cornice{transform:rotate(-2deg);max-width:420px}

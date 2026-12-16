@@ -3,19 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Osteria Corsetti 1921, Trastevere | Roma</title>
-<meta name="description" content="Cucina romana di famiglia in Piazza di San Cosimato, a Trastevere. Prenotate un tavolo o scriveteci.">
+<title>Osteria Corsetti 1921 | Osteria romana a Trastevere, Roma</title>
+<meta name="description" content="Osteria di famiglia a Trastevere dal 1921. Vi aspettiamo tutti i giorni a pranzo e cena con cucina romana fatta al momento, degustazioni e cooking class.">
 <link rel="canonical" href="https://www.corsetti1921.com/">
-<link rel="alternate" hreflang="it" href="https://www.corsetti1921.com/"><link rel="alternate" hreflang="en" href="https://www.corsetti1921.com/en/">
-<meta property="og:title" content="Osteria Corsetti 1921, Trastevere | Roma"><meta property="og:description" content="Cucina romana di famiglia in Piazza di San Cosimato, a Trastevere. Prenotate un tavolo o scriveteci.">
-<meta property="og:image" content="assets/img/galeone.webp">
+<link rel="alternate" hreflang="it" href="https://www.corsetti1921.com/"><link rel="alternate" hreflang="en" href="https://www.corsetti1921.com/en/"><link rel="alternate" hreflang="x-default" href="https://www.corsetti1921.com/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Osteria Corsetti 1921"><meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://www.corsetti1921.com/">
+<meta property="og:title" content="Osteria Corsetti 1921 | Osteria romana a Trastevere, Roma"><meta property="og:description" content="Osteria di famiglia a Trastevere dal 1921. Vi aspettiamo tutti i giorni a pranzo e cena con cucina romana fatta al momento, degustazioni e cooking class.">
+<meta property="og:image" content="https://www.corsetti1921.com/assets/img/condivisione.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Osteria Corsetti 1921, il dehors su Piazza di San Cosimato">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="assets/img/icona-192.png">
+<link rel="apple-touch-icon" href="assets/img/icona-180.png">
+
 <meta name="theme-color" content="#1c2752">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Ultra&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
 <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
-<link rel="stylesheet" href="assets/stile.css?v=298f021f">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Osteria Corsetti 1921", "servesCuisine": ["Romana", "Italiana"], "foundingDate": "1921", "address": {"@type": "PostalAddress", "streetAddress": "Piazza di San Cosimato 27", "addressLocality": "Roma", "postalCode": "00153", "addressCountry": "IT"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.88768, "longitude": 12.46945}, "hasMenu": "menu.html", "acceptsReservations": true, "description": "Cucina romana di famiglia in Piazza di San Cosimato, a Trastevere. Prenotate un tavolo o scriveteci.", "telephone": "+39 06 580 9009"}</script>
+<link rel="stylesheet" href="assets/stile.css?v=2f7cc0ef">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "@id": "https://www.corsetti1921.com/#osteria", "name": "Osteria Corsetti 1921", "url": "https://www.corsetti1921.com/", "inLanguage": "it", "image": ["https://www.corsetti1921.com/assets/img/condivisione.jpg", "https://www.corsetti1921.com/assets/img/foto/sala.webp", "https://www.corsetti1921.com/assets/img/foto/dehors.webp"], "logo": "https://www.corsetti1921.com/assets/img/icona-512.png", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "11:00", "closes": "15:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "18:00", "closes": "22:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "18:00", "closes": "23:00"}], "servesCuisine": ["Romana", "Italiana"], "foundingDate": "1921", "address": {"@type": "PostalAddress", "streetAddress": "Piazza di San Cosimato 27", "addressLocality": "Roma", "postalCode": "00153", "addressCountry": "IT"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.88768, "longitude": 12.46945}, "hasMenu": "https://www.corsetti1921.com/menu.html", "acceptsReservations": true, "description": "Cucina romana di famiglia in Piazza di San Cosimato, a Trastevere. Prenotate un tavolo o scriveteci.", "telephone": "+39 06 580 9009"}</script>
 </head>
 <body>
 <a class="salta" href="#contenuto">Vai al contenuto</a>
@@ -85,7 +92,8 @@
     return ["notte", "sera", 0];
   }
 
-  function src(n) { return dir + "ingresso-" + n + ".webp"; }
+  var piccola = window.innerWidth <= 700 ? "-m" : "";  // sul telefono la versione da 900 px (metà del peso)
+  function src(n) { return dir + "ingresso-" + n + piccola + ".webp"; }
   var ora = null;
   function aggiorna() {
     var f = fase(), sfuma = f[2] * f[2] * (3 - 2 * f[2]);  // dissolvenza morbida
@@ -376,6 +384,6 @@
   </div>
 </footer>
 <a class="wa" href="https://wa.me/393429222442" rel="noopener" aria-label="Scriveteci su WhatsApp"><i class="ph-fill ph-whatsapp-logo" aria-hidden="true"></i></a>
-<script src="assets/sito.js?v=298f021f" defer></script>
+<script src="assets/sito.js?v=2f7cc0ef" defer></script>
 </body>
 </html>
